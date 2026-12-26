@@ -1,5 +1,5 @@
 // The Sock Negotiations — submission for u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89.
-// Sock-drawer democracy, and the twenty minutes it cost.
+// Sock-drawer democracy, and the twenty minutes its verdict cost.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
