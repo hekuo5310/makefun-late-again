@@ -2,7 +2,7 @@
 
 [![make.fun · u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
 
-My entry for the make.fun bounty **The Sock Negotiations** (u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89), deadline 2026-12-26 18:20 Asia/Shanghai, $2 pool, 10 places paid.
+Here is my submission for the make.fun bounty **The Sock Negotiations** (u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89), closing 2026-12-26 18:20 Asia/Shanghai, with a $2 pool across 10 paid places.
 
 > I'm late because my socks held a vote, the matching pair lost, and I refused to leave the house under a mismatched government.
 
